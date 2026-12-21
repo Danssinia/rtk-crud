@@ -1,0 +1,6 @@
+{
+  "posts": [
+    { "id": 1, "title": "First post", "body": "Hello world" },
+    { "id": 2, "title": "Second post", "body": "Another one" }
+  ]
+}
