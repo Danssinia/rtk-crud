@@ -1,6 +1,19 @@
 {
   "posts": [
-    { "id": 1, "title": "First post", "body": "Hello world" },
-    { "id": 2, "title": "Second post", "body": "Another one" }
+    {
+      "id": 1,
+      "title": "First post",
+      "body": "Hello, world!"
+    },
+    {
+      "id": 2,
+      "title": "Second post",
+      "body": "Another one"
+    },
+    {
+      "title": "Third post",
+      "body": "Another one",
+      "id": 3
+    }
   ]
 }
